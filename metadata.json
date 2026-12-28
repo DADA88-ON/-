@@ -1,0 +1,8 @@
+{
+  "name": "Remix 서울 도시계획 3층 레이어 투자 맵",
+  "description": "2040 서울도시기본계획 기반 5대 권역·22개 중심지·4대 혁신축 부동산 투자 분석 대시보드",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
